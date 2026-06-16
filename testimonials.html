@@ -3,26 +3,30 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Read real patient reviews and success stories from SmileBright Dental. Over 500+ 5-star reviews from happy patients in Smile City.">
+    <meta name="description" content="Read real dining reviews and guest experiences from Spice & Savor in Chennai. Rated 4.9 stars by over 2,000+ happy diners.">
     <script type="application/ld+json">
     {
         "@context": "https://schema.org",
-        "@type": "DentalClinic",
-        "name": "SmileBright Dental",
-        "image": "https://images.unsplash.com/photo-1629909613654-28e377c37b09",
+        "@type": "Restaurant",
+        "name": "Spice & Savor",
+        "image": "images/hero-food.jpg",
+        "aggregateRating": {
+            "@type": "AggregateRating",
+            "ratingValue": "4.9",
+            "reviewCount": "2150"
+        },
         "address": {
             "@type": "PostalAddress",
-            "streetAddress": "123 Dental Avenue",
-            "addressLocality": "Smile City",
-            "addressRegion": "CA",
-            "postalCode": "90210"
+            "streetAddress": "123 Food Street",
+            "addressLocality": "Chennai",
+            "addressRegion": "Tamil Nadu",
+            "postalCode": "600001",
+            "addressCountry": "IN"
         },
-        "telephone": "(555) 123-4567",
-        "openingHours": "Mo-Fr 09:00-18:00, Sa 09:00-14:00",
-        "priceRange": "$$"
+        "telephone": "+91 98765 43210"
     }
     </script>
-    <title>Patient Testimonials - SmileBright Dental</title>
+    <title>Guest Reviews - Spice & Savor Restaurant</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -33,23 +37,25 @@
 <body>
     <header class="navbar">
         <div class="nav-container">
-            <a href="index.html" class="logo">SmileBright</a>
+            <a href="index.html" class="logo">
+                <i class="fas fa-utensils" style="color: #D1462F; margin-right: 8px;"></i>Spice & Savor
+            </a>
             <div class="nav-menu" id="navMenu">
                 <ul class="nav-list">
                     <li><a href="index.html" class="nav-link">Home</a></li>
-                    <li><a href="about.html" class="nav-link">About</a></li>
-                    <li><a href="services.html" class="nav-link">Services</a></li>
-                    <li><a href="meet-dentist.html" class="nav-link">Meet Dentist</a></li>
-                    <li><a href="testimonials.html" class="nav-link">Testimonials</a></li>
+                    <li><a href="about.html" class="nav-link">About Us</a></li>
+                    <li><a href="services.html" class="nav-link">Menu</a></li>
+                    <li><a href="meet-dentist.html" class="nav-link">Meet the Chef</a></li>
+                    <li><a href="testimonials.html" class="nav-link active">Reviews</a></li>
                     <li><a href="faq.html" class="nav-link">FAQ</a></li>
                     <li><a href="contact.html" class="nav-link">Contact</a></li>
-                    <li class="mobile-only"><a href="appointment.html" class="btn-appointment">Book Appointment</a></li>
+                    <li class="mobile-only"><a href="appointment.html" class="btn-appointment">Book a Table</a></li>
                 </ul>
             </div>
             <div class="nav-actions-desktop">
-                <a href="appointment.html" class="btn-appointment">Book Appointment</a>
+                <a href="appointment.html" class="btn-appointment">Book a Table</a>
             </div>
-            <button class="hamburger-menu" id="hamburgerBtn">
+            <button class="hamburger-menu" id="hamburgerBtn" aria-label="Toggle navigation">
                 <span class="bar"></span>
                 <span class="bar"></span>
                 <span class="bar"></span>
@@ -60,82 +66,84 @@
     <main>
         <section class="page-header">
             <div class="page-header-content">
-                <h1>Patient Testimonials</h1>
-                <p>Real stories from real smiles in our community</p>
+                <h1>Guest Reviews</h1>
+                <p>Real dining stories from our community in Chennai</p>
             </div>
         </section>
 
         <section class="testimonials-page-section">
             <div class="testimonials-page-container">
                 <div class="testimonials-grid-full">
+                    
                     <div class="testimonial-card-full">
                         <div class="testimonial-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
-                        <p class="testimonial-text-full">"I've been terrified of dentists my entire life. Dr. Chen and his team changed everything. They explained every step, made sure I was comfortable, and the actual procedure was painless! I actually look forward to my checkups now."</p>
+                        <p class="testimonial-text-full">"The Tandoori Salmon was absolutely stellar—perfectly smoked with a rich fusion of spices. The ambiance is warm and the hospitality is truly authentic Indian. We will definitely be back!"</p>
                         <div class="testimonial-author-full">
-                            <strong>Jennifer Martinez</strong>
-                            <span>Root Canal Patient</span>
-                            <div class="verified-badge"><i class="fas fa-check-circle" style="margin-right: 4px;"></i>Verified Patient</div>
+                            <strong>Amit Roy</strong>
+                            <span>Verified Diner</span>
+                            <div class="verified-badge"><i class="fas fa-check-circle" style="margin-right: 4px;"></i>Verified Guest</div>
                         </div>
                     </div>
 
                     <div class="testimonial-card-full">
                         <div class="testimonial-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
-                        <p class="testimonial-text-full">"My 5-year-old needed a filling and I was so nervous. The pediatric team was AMAZING. They used a 'tell-show-do' approach and my daughter didn't even cry! She asks when she can go back to see the 'tooth fairy doctor'."</p>
+                        <p class="testimonial-text-full">"An incredible culinary experience! The Mushroom Risotto with truffle oil and Indian spices was a revelation. It is the perfect marriage of Italian and Indian cuisines. Highly recommend."</p>
                         <div class="testimonial-author-full">
-                            <strong>David Kim</strong>
-                            <span>Parent</span>
-                            <div class="verified-badge"><i class="fas fa-check-circle" style="margin-right: 4px;"></i>Verified Patient</div>
+                            <strong>Priya Sharma</strong>
+                            <span>Food Critic</span>
+                            <div class="verified-badge"><i class="fas fa-check-circle" style="margin-right: 4px;"></i>Verified Guest</div>
                         </div>
                     </div>
 
                     <div class="testimonial-card-full">
                         <div class="testimonial-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
-                        <p class="testimonial-text-full">"I got Invisalign through SmileBright and the results are incredible. The team was so supportive throughout my 8-month journey. My only regret is not doing it sooner!"</p>
+                        <p class="testimonial-text-full">"Spice & Savor exceeded all our expectations. The lamb chops were cooked to perfection and the mint chutney was outstanding. A premium dining experience in Chennai."</p>
                         <div class="testimonial-author-full">
-                            <strong>Rachel Thompson</strong>
-                            <span>Invisalign Patient</span>
-                            <div class="verified-badge"><i class="fas fa-check-circle" style="margin-right: 4px;"></i>Verified Patient</div>
+                            <strong>Vikram Malhotra</strong>
+                            <span>Local Guide</span>
+                            <div class="verified-badge"><i class="fas fa-check-circle" style="margin-right: 4px;"></i>Verified Guest</div>
                         </div>
                     </div>
 
                     <div class="testimonial-card-full">
                         <div class="testimonial-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
-                        <p class="testimonial-text-full">"Had a dental emergency on a Saturday morning. They got me in within 2 hours, diagnosed the issue, and fixed it right away. The staff was professional, caring, and the pricing was fair. Highly recommend!"</p>
+                        <p class="testimonial-text-full">"If you visit, you must try the Awadhi Biryani. The slow dum-cooked process inside clay pots keeps the lamb extremely tender and the rice incredibly fragrant. Pure bliss!"</p>
                         <div class="testimonial-author-full">
-                            <strong>Marcus Williams</strong>
-                            <span>Emergency Patient</span>
-                            <div class="verified-badge"><i class="fas fa-check-circle" style="margin-right: 4px;"></i>Verified Patient</div>
+                            <strong>Sanjay Krishnan</strong>
+                            <span>Verified Diner</span>
+                            <div class="verified-badge"><i class="fas fa-check-circle" style="margin-right: 4px;"></i>Verified Guest</div>
                         </div>
                     </div>
 
                     <div class="testimonial-card-full">
                         <div class="testimonial-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
-                        <p class="testimonial-text-full">"I needed extensive cosmetic work. Dr. Chen created a treatment plan that worked with my budget and timeline. The results exceeded my expectations. I can't stop smiling!"</p>
+                        <p class="testimonial-text-full">"Priya Patel's Gulab Jamun was the highlight of our evening. Light, warm, and flavored with just the right amount of cardamom and rose water. Outstanding dessert!"</p>
                         <div class="testimonial-author-full">
-                            <strong>Lisa Park</strong>
-                            <span>Cosmetic Dentistry Patient</span>
-                            <div class="verified-badge"><i class="fas fa-check-circle" style="margin-right: 4px;"></i>Verified Patient</div>
+                            <strong>Anjali Mehta</strong>
+                            <span>Verified Diner</span>
+                            <div class="verified-badge"><i class="fas fa-check-circle" style="margin-right: 4px;"></i>Verified Guest</div>
                         </div>
                     </div>
 
                     <div class="testimonial-card-full">
                         <div class="testimonial-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
-                        <p class="testimonial-text-full">"The entire team at SmileBright is wonderful. From the front desk to the hygienists to the dentists - everyone is friendly, professional, and truly cares. Best dental practice I've ever been to."</p>
+                        <p class="testimonial-text-full">"A fantastic fine-dining restaurant! The service is impeccable—the staff was very knowledgeable about spice levels and wine pairings. Modern Indian fusion at its absolute best."</p>
                         <div class="testimonial-author-full">
-                            <strong>Robert Chen</strong>
-                            <span>5+ Year Patient</span>
-                            <div class="verified-badge"><i class="fas fa-check-circle" style="margin-right: 4px;"></i>Verified Patient</div>
+                            <strong>Rohan Sen</strong>
+                            <span>Verified Diner</span>
+                            <div class="verified-badge"><i class="fas fa-check-circle" style="margin-right: 4px;"></i>Verified Guest</div>
                         </div>
                     </div>
+
                 </div>
 
                 <div class="testimonials-stats">
                     <div class="stat-item">
-                        <span class="stat-number">500+</span>
+                        <span class="stat-number">2,000+</span>
                         <span class="stat-label">5-Star Reviews</span>
                     </div>
                     <div class="stat-item">
-                        <span class="stat-number">98%</span>
+                        <span class="stat-number">99%</span>
                         <span class="stat-label">Would Recommend</span>
                     </div>
                     <div class="stat-item">
@@ -145,45 +153,45 @@
                 </div>
 
                 <div class="testimonials-cta-page">
-                    <h3>Ready to join our happy patients?</h3>
-                    <a href="appointment.html" class="btn-primary">Book Your Appointment →</a>
+                    <h3>Ready to experience Spice & Savor?</h3>
+                    <a href="appointment.html" class="btn-primary">Book Your Table Now →</a>
                 </div>
             </div>
         </section>
     </main>
 
     <a href="appointment.html" class="floating-widget">
-        <i class="fas fa-exclamation-circle" style="margin-right: 8px;"></i>Emergency? Same-Day Appointments Available
+        <i class="fas fa-calendar-alt" style="margin-right: 8px;"></i>Book Your Table Online
     </a>
 
     <footer class="footer">
         <div class="footer-container">
             <div class="footer-column">
-                <h3>SmileBright Dental</h3>
-                <p>Advanced dentistry with a gentle touch since 2010.</p>
+                <h3>Spice & Savor</h3>
+                <p>Authentic Flavors, Warm Hospitality. Modern Indian Fusion dining since 2015.</p>
             </div>
             <div class="footer-column">
                 <h3>Quick Links</h3>
                 <ul>
                     <li><a href="index.html">Home</a></li>
-                    <li><a href="about.html">About</a></li>
-                    <li><a href="services.html">Services</a></li>
-                    <li><a href="appointment.html">Book Appointment</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="services.html">Menu</a></li>
+                    <li><a href="appointment.html">Book Table</a></li>
                 </ul>
             </div>
             <div class="footer-column">
                 <h3>Contact</h3>
-                <p><i class="fas fa-map-marker-alt" style="color: #E8B86B; margin-right: 8px;"></i>123 Dental Avenue, Smile City, CA 90210</p>
-                <p><i class="fas fa-phone" style="color: #E8B86B; margin-right: 8px;"></i>(555) 123-4567</p>
-                <p><i class="fas fa-envelope" style="color: #E8B86B; margin-right: 8px;"></i>hello@smilebright.com</p>
+                <p><i class="fas fa-map-marker-alt" style="color: #E8A317; margin-right: 8px;"></i>123 Food Street, Chennai, India</p>
+                <p><i class="fas fa-phone" style="color: #E8A317; margin-right: 8px;"></i>+91 98765 43210</p>
+                <p><i class="fas fa-envelope" style="color: #E8A317; margin-right: 8px;"></i>hello@spiceandsavor.com</p>
             </div>
             <div class="footer-column">
                 <h3>Hours</h3>
-                <p>Mon-Fri: 9am-6pm<br>Sat: 9am-2pm<br>Sun: Closed</p>
+                <p>Tue-Sun: 7pm-11pm<br>Mon: Closed</p>
             </div>
         </div>
         <div class="footer-bottom">
-            <p>&copy; 2024 SmileBright Dental. All rights reserved.</p>
+            <p>&copy; 2026 Spice & Savor. All rights reserved.</p>
         </div>
     </footer>
 </body>

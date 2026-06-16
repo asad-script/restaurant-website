@@ -3,26 +3,22 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Explore our comprehensive dental services including general dentistry, cosmetic treatments, root canals, pediatric care, Invisalign, and emergency services.">
+    <meta name="description" content="Explore the mouthwatering menu at Spice & Savor in Chennai. Try our famous Tandoori Salmon, Paneer Tikka, Awadhi Biryani, and artisanal desserts.">
     <script type="application/ld+json">
     {
         "@context": "https://schema.org",
-        "@type": "DentalClinic",
-        "name": "SmileBright Dental",
-        "image": "https://images.unsplash.com/photo-1629909613654-28e377c37b09",
-        "address": {
-            "@type": "PostalAddress",
-            "streetAddress": "123 Dental Avenue",
-            "addressLocality": "Smile City",
-            "addressRegion": "CA",
-            "postalCode": "90210"
-        },
-        "telephone": "(555) 123-4567",
-        "openingHours": "Mo-Fr 09:00-18:00, Sa 09:00-14:00",
-        "priceRange": "$$"
+        "@type": "Menu",
+        "name": "Spice & Savor Menu",
+        "image": "images/hero-food.jpg",
+        "offers": {
+            "@type": "AggregateOffer",
+            "priceCurrency": "INR",
+            "lowPrice": "100",
+            "highPrice": "950"
+        }
     }
     </script>
-    <title>Our Dental Services - SmileBright Dental</title>
+    <title>Our Menu - Spice & Savor Restaurant</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -31,24 +27,25 @@
     <script src="js/main.js" defer></script>
 </head>
 <body>
-    <!-- Same navbar structure as index.html -->
     <header class="navbar">
         <div class="nav-container">
-            <a href="index.html" class="logo">SmileBright</a>
+            <a href="index.html" class="logo">
+                <i class="fas fa-utensils" style="color: #D1462F; margin-right: 8px;"></i>Spice & Savor
+            </a>
             <div class="nav-menu" id="navMenu">
                 <ul class="nav-list">
                     <li><a href="index.html" class="nav-link">Home</a></li>
-                    <li><a href="about.html" class="nav-link">About</a></li>
-                    <li><a href="services.html" class="nav-link">Services</a></li>
-                    <li><a href="meet-dentist.html" class="nav-link">Meet Dentist</a></li>
-                    <li><a href="testimonials.html" class="nav-link">Testimonials</a></li>
+                    <li><a href="about.html" class="nav-link">About Us</a></li>
+                    <li><a href="services.html" class="nav-link active">Menu</a></li>
+                    <li><a href="meet-dentist.html" class="nav-link">Meet the Chef</a></li>
+                    <li><a href="testimonials.html" class="nav-link">Reviews</a></li>
                     <li><a href="faq.html" class="nav-link">FAQ</a></li>
                     <li><a href="contact.html" class="nav-link">Contact</a></li>
-                    <li class="mobile-only"><a href="appointment.html" class="btn-appointment">Book Appointment</a></li>
+                    <li class="mobile-only"><a href="appointment.html" class="btn-appointment">Book a Table</a></li>
                 </ul>
             </div>
             <div class="nav-actions-desktop">
-                <a href="appointment.html" class="btn-appointment">Book Appointment</a>
+                <a href="appointment.html" class="btn-appointment">Book a Table</a>
             </div>
             <button class="hamburger-menu" id="hamburgerBtn" aria-label="Toggle navigation">
                 <span class="bar"></span>
@@ -61,143 +58,183 @@
     <main>
         <section class="page-header">
             <div class="page-header-content">
-                <h1>Our Dental Services</h1>
-                <p>Comprehensive care for your entire family</p>
+                <h1>Our Fusion Menu</h1>
+                <p>A celebration of Indian spices with modern culinary artistry</p>
             </div>
         </section>
 
         <section class="services-detailed">
             <div class="services-detailed-container">
-                <div id="general" class="service-detailed-card">
-                    <div class="service-detailed-icon"><i class="fas fa-tooth" style="color: #0A6E6E;"></i></div>
+                
+                <!-- STARTERS SECTION -->
+                <div style="text-align: center; margin-top: 2rem; margin-bottom: 1rem;">
+                    <span class="section-badge">Appetizers & Starters</span>
+                </div>
+
+                <div id="paneer-tikka" class="service-detailed-card">
+                    <div style="min-width: 200px; max-width: 200px;">
+                        <img src="images/paneer-tikka.jpg" alt="Paneer Tikka" style="width:100%; border-radius:8px; object-fit:cover; height:150px;">
+                    </div>
                     <div class="service-detailed-content">
-                        <h2>General Dentistry</h2>
-                        <p>Regular dental checkups and cleanings are the foundation of good oral health. Our comprehensive general dentistry services include:</p>
+                        <h2>Paneer Tikka</h2>
+                        <p>Charred marinated paneer cubes skewered with fresh bell peppers, onions, and slow-roasted in our traditional clay oven.</p>
                         <ul>
-                            <li>Comprehensive oral exams</li>
-                            <li>Professional teeth cleaning</li>
-                            <li>Digital X-rays</li>
-                            <li>Fillings and restorations</li>
-                            <li>Gum disease treatment</li>
+                            <li>House-roasted spices infusion</li>
+                            <li>Sourced local organic paneer</li>
+                            <li>Served with fresh mint-coriander chutney</li>
                         </ul>
-                        <div class="service-price">Starting from $89</div>
-                        <a href="appointment.html" class="btn-outline">Book General Checkup &rarr;</a>
+                        <div class="service-price">₹550</div>
+                        <a href="appointment.html" class="btn-outline">Reserve a Table to Order &rarr;</a>
                     </div>
                 </div>
 
-                <div id="cosmetic" class="service-detailed-card">
-                    <div class="service-detailed-icon"><i class="fas fa-star" style="color: #E8B86B;"></i></div>
+                <!-- MAINS SECTION -->
+                <div style="text-align: center; margin-top: 4rem; margin-bottom: 1rem;">
+                    <span class="section-badge">Mains</span>
+                </div>
+
+                <div id="tandoori-salmon" class="service-detailed-card">
+                    <div style="min-width: 200px; max-width: 200px;">
+                        <img src="images/tandoori-salmon.jpg" alt="Tandoori Salmon" style="width:100%; border-radius:8px; object-fit:cover; height:150px;">
+                    </div>
                     <div class="service-detailed-content">
-                        <h2>Cosmetic Dentistry</h2>
-                        <p>Transform your smile with our advanced cosmetic treatments designed to boost your confidence.</p>
+                        <h2>Tandoori Salmon</h2>
+                        <p>Premium fresh Atlantic salmon smoked in our clay oven, infused with mustard oil and traditional blend of spices.</p>
                         <ul>
-                            <li>Professional teeth whitening</li>
-                            <li>Porcelain veneers</li>
-                            <li>Dental bonding</li>
-                            <li>Complete smile makeovers</li>
+                            <li>Smoked in traditional clay oven</li>
+                            <li>Mustard oil & fenugreek marinade</li>
+                            <li>Accompanied by saffron-infused pilaf</li>
                         </ul>
-                        <div class="service-price">From $199</div>
-                        <a href="appointment.html" class="btn-outline">Book Consultation &rarr;</a>
+                        <div class="service-price">₹850</div>
+                        <a href="appointment.html" class="btn-outline">Reserve a Table to Order &rarr;</a>
                     </div>
                 </div>
 
-                <div id="root-canal" class="service-detailed-card">
-                    <div class="service-detailed-icon"><i class="fas fa-tooth" style="color: #0A6E6E;"></i></div>
+                <div id="mushroom-risotto" class="service-detailed-card">
+                    <div style="min-width: 200px; max-width: 200px;">
+                        <img src="images/mushroom-risotto.jpg" alt="Mushroom Risotto" style="width:100%; border-radius:8px; object-fit:cover; height:150px;">
+                    </div>
                     <div class="service-detailed-content">
-                        <h2>Root Canal Therapy</h2>
-                        <p>Pain-free root canal treatment to save infected teeth and relieve discomfort.</p>
+                        <h2>Mushroom Risotto</h2>
+                        <p>Creamy Italian arborio rice slow-cooked with a rich selection of wild mushrooms, premium truffle oil, and subtle Indian spices.</p>
                         <ul>
-                            <li>Pain management techniques</li>
-                            <li>Single-visit root canals</li>
-                            <li>Same-day crown placement</li>
+                            <li>Infused with pure truffle oil</li>
+                            <li>Locally sourced shiitake and button mushrooms</li>
+                            <li>Topped with fresh parmesan and toasted cumin dust</li>
                         </ul>
-                        <div class="service-price">From $450</div>
-                        <a href="appointment.html" class="btn-outline">Book Root Canal &rarr;</a>
+                        <div class="service-price">₹650</div>
+                        <a href="appointment.html" class="btn-outline">Reserve a Table to Order &rarr;</a>
                     </div>
                 </div>
 
-                <div id="pediatric" class="service-detailed-card">
-                    <div class="service-detailed-icon"><i class="fas fa-baby" style="color: #0A6E6E;"></i></div>
+                <div id="lamb-chops" class="service-detailed-card">
+                    <div style="min-width: 200px; max-width: 200px;">
+                        <img src="images/lamb-chops.jpg" alt="Lamb Chops" style="width:100%; border-radius:8px; object-fit:cover; height:150px;">
+                    </div>
                     <div class="service-detailed-content">
-                        <h2>Pediatric Dentistry</h2>
-                        <p>Creating positive dental experiences for children that last a lifetime.</p>
+                        <h2>Lamb Chops</h2>
+                        <p>French-cut premium lamb chops crusted with roasted peppercorns and fennel, pan-seared to juicy perfection.</p>
                         <ul>
-                            <li>First dental visits (age 1+)</li>
-                            <li>Sealants and fluoride treatments</li>
-                            <li>Gentle, kid-friendly approach</li>
-                            <li>Early orthodontic assessments</li>
+                            <li>Herb-crusted roasted coating</li>
+                            <li>Accompanied by a spicy mint-cilantro chutney</li>
+                            <li>Served with charred root vegetables</li>
                         </ul>
-                        <div class="service-price">From $75</div>
-                        <a href="appointment.html" class="btn-outline">Book Child's Visit &rarr;</a>
+                        <div class="service-price">₹950</div>
+                        <a href="appointment.html" class="btn-outline">Reserve a Table to Order &rarr;</a>
                     </div>
                 </div>
 
-                <div id="invisalign" class="service-detailed-card">
-                    <div class="service-detailed-icon"><i class="fas fa-smile" style="color: #0A6E6E;"></i></div>
+                <div id="biryani" class="service-detailed-card">
+                    <div style="min-width: 200px; max-width: 200px;">
+                        <img src="images/biryani.jpg" alt="Biryani" style="width:100%; border-radius:8px; object-fit:cover; height:150px;">
+                    </div>
                     <div class="service-detailed-content">
-                        <h2>Invisalign Clear Aligners</h2>
-                        <p>Straighten your teeth discreetly with virtually invisible aligners.</p>
+                        <h2>Awadhi Biryani</h2>
+                        <p>Fragrant long-grain basmati rice, layered with tender meat, cooked on slow dum process in sealed clay pots with saffron and herbs.</p>
                         <ul>
-                            <li>Free initial consultation</li>
-                            <li>3D digital treatment planning</li>
-                            <li>Flexible payment plans</li>
+                            <li>Slow-cooked (dum-cooked) in sealed clay pots</li>
+                            <li>Exotic spices & pure saffron threads</li>
+                            <li>Served with traditional garlic-cucumber raita</li>
                         </ul>
-                        <div class="service-price">From $2,500</div>
-                        <a href="appointment.html" class="btn-outline">Book Invisalign Consult &rarr;</a>
+                        <div class="service-price">₹750</div>
+                        <a href="appointment.html" class="btn-outline">Reserve a Table to Order &rarr;</a>
                     </div>
                 </div>
 
-                <div id="emergency" class="service-detailed-card">
-                    <div class="service-detailed-icon"><i class="fas fa-ambulance" style="color: #0A6E6E;"></i></div>
+                <!-- DESSERTS SECTION -->
+                <div style="text-align: center; margin-top: 4rem; margin-bottom: 1rem;">
+                    <span class="section-badge">Desserts & Drinks</span>
+                </div>
+
+                <div id="gulab-jamun" class="service-detailed-card">
+                    <div style="min-width: 200px; max-width: 200px;">
+                        <img src="images/gulab-jamun.jpg" alt="Gulab Jamun" style="width:100%; border-radius:8px; object-fit:cover; height:150px;">
+                    </div>
                     <div class="service-detailed-content">
-                        <h2>Emergency Dental Care</h2>
-                        <p>Same-day appointments for dental emergencies, including evenings and weekends.</p>
+                        <h2>Gulab Jamun</h2>
+                        <p>Soft, warm dumplings made of refined milk solids, gently fried and soaked in cardamom and saffron-infused rose syrup.</p>
                         <ul>
-                            <li>Severe tooth pain</li>
-                            <li>Broken or knocked-out teeth</li>
-                            <li>Lost fillings or crowns</li>
-                            <li>Abscesses and infections</li>
+                            <li>Served warm with a sprinkle of crushed pistachios</li>
+                            <li>Rose water syrup recipe</li>
+                            <li>Optional vanilla bean ice cream pairing</li>
                         </ul>
-                        <div class="service-price">Emergency fee: $149</div>
-                        <a href="tel:5551234567" class="btn-outline">Call Now: (555) 123-4567 &rarr;</a>
+                        <div class="service-price">₹250</div>
+                        <a href="appointment.html" class="btn-outline">Reserve a Table to Order &rarr;</a>
                     </div>
                 </div>
+
+                <!-- DRINKS -->
+                <div id="drinks" class="service-detailed-card">
+                    <div class="service-detailed-icon"><i class="fas fa-wine-glass" style="color: #D1462F;"></i></div>
+                    <div class="service-detailed-content">
+                        <h2>Beverages & Signature Mocktails</h2>
+                        <p>Complement your meal with our traditional cooling beverages and fusion mocktails.</p>
+                        <ul>
+                            <li><strong>Mango Lassi (₹150)</strong> - Creamy yogurt blend with Alphonso mango pulp and cardamom dust.</li>
+                            <li><strong>Spiced Masala Chai (₹100)</strong> - Slow-brewed black tea with milk, fresh ginger, and cardamom.</li>
+                            <li><strong>Fresh Lime Soda (₹120)</strong> - Sparkling citrus cooling beverage (Sweet, Salt, or Mixed).</li>
+                        </ul>
+                        <div class="service-price">Starting from ₹100</div>
+                        <a href="appointment.html" class="btn-outline">Reserve a Table &rarr;</a>
+                    </div>
+                </div>
+
             </div>
         </section>
     </main>
 
     <a href="appointment.html" class="floating-widget">
-        <i class="fas fa-exclamation-circle" style="margin-right: 8px;"></i>Emergency? Same-Day Appointments Available
+        <i class="fas fa-calendar-alt" style="margin-right: 8px;"></i>Book Your Table Online
     </a>
 
     <footer class="footer">
         <div class="footer-container">
             <div class="footer-column">
-                <h3>SmileBright Dental</h3>
-                <p>Advanced dentistry with a gentle touch since 2010.</p>
+                <h3>Spice & Savor</h3>
+                <p>Authentic Flavors, Warm Hospitality. Modern Indian Fusion dining since 2015.</p>
             </div>
             <div class="footer-column">
                 <h3>Quick Links</h3>
                 <ul>
                     <li><a href="index.html">Home</a></li>
-                    <li><a href="about.html">About</a></li>
-                    <li><a href="services.html">Services</a></li>
-                    <li><a href="appointment.html">Book Appointment</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="services.html">Menu</a></li>
+                    <li><a href="appointment.html">Book Table</a></li>
                 </ul>
             </div>
             <div class="footer-column">
                 <h3>Contact</h3>
-                <p><i class="fas fa-map-marker-alt" style="color: #E8B86B; margin-right: 8px;"></i>123 Dental Avenue, Smile City, CA 90210</p>
-                <p><i class="fas fa-phone" style="color: #E8B86B; margin-right: 8px;"></i>(555) 123-4567</p>
-                <p><i class="fas fa-envelope" style="color: #E8B86B; margin-right: 8px;"></i>hello@smilebright.com</p>
+                <p><i class="fas fa-map-marker-alt" style="color: #E8A317; margin-right: 8px;"></i>123 Food Street, Chennai, India</p>
+                <p><i class="fas fa-phone" style="color: #E8A317; margin-right: 8px;"></i>+91 98765 43210</p>
+                <p><i class="fas fa-envelope" style="color: #E8A317; margin-right: 8px;"></i>hello@spiceandsavor.com</p>
             </div>
             <div class="footer-column">
                 <h3>Hours</h3>
-                <p>Mon-Fri: 9am-6pm<br>Sat: 9am-2pm<br>Sun: Closed</p>
+                <p>Tue-Sun: 7pm-11pm<br>Mon: Closed</p>
             </div>
         </div>
         <div class="footer-bottom">
-            <p>&copy; 2024 SmileBright Dental. All rights reserved.</p>
+            <p>&copy; 2026 Spice & Savor. All rights reserved.</p>
         </div>
     </footer>
 </body>

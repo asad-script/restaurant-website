@@ -1,53 +1,63 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Answers to common questions about dental appointments, insurance, procedures, and children's dentistry at SmileBright Dental.">
+    <meta name="description"
+        content="Answers to common questions about reservations, dietary requirements, parking, private events, and family dining at Spice & Savor.">
     <script type="application/ld+json">
     {
         "@context": "https://schema.org",
-        "@type": "DentalClinic",
-        "name": "SmileBright Dental",
-        "image": "https://images.unsplash.com/photo-1629909613654-28e377c37b09",
-        "address": {
-            "@type": "PostalAddress",
-            "streetAddress": "123 Dental Avenue",
-            "addressLocality": "Smile City",
-            "addressRegion": "CA",
-            "postalCode": "90210"
-        },
-        "telephone": "(555) 123-4567",
-        "openingHours": "Mo-Fr 09:00-18:00, Sa 09:00-14:00",
-        "priceRange": "$$"
+        "@type": "FAQPage",
+        "mainEntity": [{
+            "@type": "Question",
+            "name": "How do I book a table at Spice & Savor?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "You can book a table online through our Reservation page or call us directly at +91 98765 43210. We recommend booking at least 24 hours in advance for weekend dinners."
+            }
+        }, {
+            "@type": "Question",
+            "name": "Do you have vegetarian and vegan options?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes, we offer a wide range of vegetarian and vegan dishes! Our menu clearly marks all dietary options, including our popular charred Paneer Tikka."
+            }
+        }]
     }
     </script>
-    <title>Frequently Asked Questions - SmileBright Dental</title>
+    <title>Frequently Asked Questions - Spice & Savor Restaurant</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link rel="stylesheet" href="css/style.css">
     <script src="js/main.js" defer></script>
 </head>
+
 <body>
     <header class="navbar">
         <div class="nav-container">
-            <a href="index.html" class="logo">SmileBright</a>
+            <a href="index.html" class="logo">
+                <i class="fas fa-utensils" style="color: #D1462F; margin-right: 8px;"></i>Spice & Savor
+            </a>
             <div class="nav-menu" id="navMenu">
                 <ul class="nav-list">
                     <li><a href="index.html" class="nav-link">Home</a></li>
-                    <li><a href="about.html" class="nav-link">About</a></li>
-                    <li><a href="services.html" class="nav-link">Services</a></li>
-                    <li><a href="meet-dentist.html" class="nav-link">Meet Dentist</a></li>
-                    <li><a href="testimonials.html" class="nav-link">Testimonials</a></li>
-                    <li><a href="faq.html" class="nav-link">FAQ</a></li>
+                    <li><a href="about.html" class="nav-link">About Us</a></li>
+                    <li><a href="services.html" class="nav-link">Menu</a></li>
+                    <li><a href="meet-dentist.html" class="nav-link">Meet the Chef</a></li>
+                    <li><a href="testimonials.html" class="nav-link">Reviews</a></li>
+                    <li><a href="faq.html" class="nav-link active">FAQ</a></li>
                     <li><a href="contact.html" class="nav-link">Contact</a></li>
-                    <li class="mobile-only"><a href="appointment.html" class="btn-appointment">Book Appointment</a></li>
+                    <li class="mobile-only"><a href="appointment.html" class="btn-appointment">Book a Table</a></li>
                 </ul>
             </div>
             <div class="nav-actions-desktop">
-                <a href="appointment.html" class="btn-appointment">Book Appointment</a>
+                <a href="appointment.html" class="btn-appointment">Book a Table</a>
             </div>
             <button class="hamburger-menu" id="hamburgerBtn" aria-label="Toggle navigation">
                 <span class="bar"></span>
@@ -61,7 +71,7 @@
         <section class="page-header">
             <div class="page-header-content">
                 <h1>Frequently Asked Questions</h1>
-                <p>Everything you need to know about SmileBright Dental</p>
+                <p>Everything you need to know about dining at Spice & Savor</p>
             </div>
         </section>
 
@@ -69,200 +79,175 @@
             <div class="faq-container">
                 <div class="faq-categories">
                     <button class="category-btn active" data-category="all">All Questions</button>
-                    <button class="category-btn" data-category="appointments">Appointments</button>
-                    <button class="category-btn" data-category="insurance">Insurance & Payment</button>
-                    <button class="category-btn" data-category="procedures">Procedures</button>
-                    <button class="category-btn" data-category="children">Children's Dentistry</button>
+                    <button class="category-btn" data-category="reservations">Reservations</button>
+                    <button class="category-btn" data-category="dietary">Dietary</button>
+                    <button class="category-btn" data-category="parking">Parking</button>
+                    <button class="category-btn" data-category="events">Private Events</button>
+                    <button class="category-btn" data-category="kids">Kids</button>
                 </div>
 
                 <div class="faq-accordion">
-                    <div class="faq-item" data-category="appointments">
+
+                    <!-- Reservations -->
+                    <div class="faq-item" data-category="reservations">
                         <div class="faq-question">
-                            <span>How do I schedule an appointment?</span>
+                            <span>How do I book a table at Spice & Savor?</span>
                             <span class="faq-icon">+</span>
                         </div>
                         <div class="faq-answer">
-                            <p>You can schedule an appointment by:</p>
+                            <p>You can book a table by:</p>
                             <ul>
-                                <li>Calling us at (555) 123-4567</li>
-                                <li>Using our online booking form on the Appointment page</li>
-                                <li>Emailing us at appointments@smilebright.com</li>
+                                <li>Using our online reservation form on the Book Table page</li>
+                                <li>Calling us directly at +91 98765 43210</li>
+                                <li>Emailing our booking desk at reservations@spiceandsavor.com</li>
                             </ul>
-                            <p>We recommend booking 2-3 weeks in advance for routine cleanings, but we offer same-day appointments for emergencies.</p>
+                            <p>We recommend booking at least 24 hours in advance for dinner, especially on weekends.</p>
                         </div>
                     </div>
 
-                    <div class="faq-item" data-category="insurance">
+                    <div class="faq-item" data-category="reservations">
                         <div class="faq-question">
-                            <span>Do you accept insurance?</span>
+                            <span>What is the maximum table size I can book online?</span>
                             <span class="faq-icon">+</span>
                         </div>
                         <div class="faq-answer">
-                            <p>Yes! We accept most major dental insurance plans including:</p>
-                            <ul>
-                                <li>Delta Dental</li>
-                                <li>Cigna</li>
-                                <li>Aetna</li>
-                                <li>MetLife</li>
-                                <li>Guardian</li>
-                            </ul>
-                            <p>We also offer flexible payment plans and financing options through CareCredit. Call us to verify your specific plan.</p>
+                            <p>Our online system accepts table bookings for 1 to 20 guests. For groups larger than 20,
+                                please call us or contact our events coordinator to discuss custom layouts and menu
+                                options.</p>
                         </div>
                     </div>
 
-                    <div class="faq-item" data-category="appointments">
+                    <!-- Dietary -->
+                    <div class="faq-item" data-category="dietary">
                         <div class="faq-question">
-                            <span>What should I bring to my first visit?</span>
+                            <span>Do you have vegetarian and vegan options?</span>
                             <span class="faq-icon">+</span>
                         </div>
                         <div class="faq-answer">
-                            <p>Please bring:</p>
-                            <ul>
-                                <li>Valid ID</li>
-                                <li>Insurance card (if applicable)</li>
-                                <li>List of current medications</li>
-                                <li>Any recent dental X-rays (if available)</li>
-                                <li>Completed new patient forms (we'll email these to you)</li>
-                            </ul>
+                            <p>Yes! We have an extensive selection of vegetarian and vegan-adaptable dishes. Our items
+                                are labeled clearly on the menu, and our kitchen takes great care in preventing
+                                cross-contamination.</p>
                         </div>
                     </div>
 
-                    <div class="faq-item" data-category="procedures">
+                    <div class="faq-item" data-category="dietary">
                         <div class="faq-question">
-                            <span>Is dental treatment painful?</span>
+                            <span>How do you handle severe food allergies?</span>
                             <span class="faq-icon">+</span>
                         </div>
                         <div class="faq-answer">
-                            <p>We prioritize your comfort! We use:</p>
-                            <ul>
-                                <li>Advanced local anesthetics for numbing</li>
-                                <li>Laser dentistry for minimally invasive procedures</li>
-                                <li>Sedation options for anxious patients</li>
-                                <li>TV and music during treatments</li>
-                            </ul>
-                            <p>Most patients report little to no discomfort during their procedures.</p>
+                            <p>Please notify your server of any food allergies before ordering. Our head chef will be
+                                informed, and we will customize the preparation of your dishes (such as nut-free or
+                                gluten-free requests) to ensure safety.</p>
                         </div>
                     </div>
 
-                    <div class="faq-item" data-category="children">
+                    <!-- Parking -->
+                    <div class="faq-item" data-category="parking">
                         <div class="faq-question">
-                            <span>At what age should my child first see a dentist?</span>
+                            <span>Is guest parking available at the restaurant?</span>
                             <span class="faq-icon">+</span>
                         </div>
                         <div class="faq-answer">
-                            <p>The American Dental Association recommends children have their first dental visit by age 1 or within 6 months of their first tooth appearing. Early visits help:</p>
-                            <ul>
-                                <li>Prevent cavities</li>
-                                <li>Build positive dental habits</li>
-                                <li>Catch developmental issues early</li>
-                            </ul>
+                            <p>Yes, we offer complimentary valet parking for all dining guests during our hours of
+                                operation. You can pull up directly to the main entrance on Food Street.</p>
                         </div>
                     </div>
 
-                    <div class="faq-item" data-category="insurance">
+                    <!-- Private Events -->
+                    <div class="faq-item" data-category="events">
                         <div class="faq-question">
-                            <span>Do you offer payment plans?</span>
+                            <span>Can I rent the restaurant or host a private event?</span>
                             <span class="faq-icon">+</span>
                         </div>
                         <div class="faq-answer">
-                            <p>Yes! We offer:</p>
-                            <ul>
-                                <li>CareCredit medical financing (6-12 months interest-free)</li>
-                                <li>In-house payment plans for larger treatments</li>
-                                <li>10% discount for upfront cash payments</li>
-                                <li>Senior and military discounts</li>
-                            </ul>
-                            <p>Contact our billing department to discuss options that fit your budget.</p>
+                            <p>Yes, we host private events! We feature an elegant private dining room suitable for
+                                corporate gatherings, birthdays, and anniversary dinners. We also offer full restaurant
+                                buyouts on select days.</p>
                         </div>
                     </div>
 
-                    <div class="faq-item" data-category="procedures">
+                    <!-- Kids -->
+                    <div class="faq-item" data-category="kids">
                         <div class="faq-question">
-                            <span>How often should I get dental cleanings?</span>
+                            <span>Do you offer a children's menu or child seating?</span>
                             <span class="faq-icon">+</span>
                         </div>
                         <div class="faq-answer">
-                            <p>Most patients should get professional cleanings every 6 months. However, some patients may need more frequent visits (every 3-4 months) if they have:</p>
-                            <ul>
-                                <li>Gum disease</li>
-                                <li>Diabetes</li>
-                                <li>A history of frequent cavities</li>
-                                <li>Smoking habits</li>
-                            </ul>
+                            <p>Yes, we are a family-friendly restaurant. We offer comfortable booster seats, high
+                                chairs, and a kids' menu with non-spicy, child-approved versions of our classic dishes.
+                            </p>
                         </div>
                     </div>
+
                 </div>
             </div>
         </section>
     </main>
 
     <a href="appointment.html" class="floating-widget">
-        <i class="fas fa-exclamation-circle" style="margin-right: 8px;"></i>Emergency? Same-Day Appointments Available
+        <i class="fas fa-calendar-alt" style="margin-right: 8px;"></i>Book Your Table Online
     </a>
 
     <footer class="footer">
         <div class="footer-container">
             <div class="footer-column">
-                <h3>SmileBright Dental</h3>
-                <p>Advanced dentistry with a gentle touch since 2010.</p>
+                <h3>Spice & Savor</h3>
+                <p>Authentic Flavors, Warm Hospitality. Modern Indian Fusion dining since 2015.</p>
             </div>
             <div class="footer-column">
                 <h3>Quick Links</h3>
                 <ul>
                     <li><a href="index.html">Home</a></li>
-                    <li><a href="about.html">About</a></li>
-                    <li><a href="services.html">Services</a></li>
-                    <li><a href="appointment.html">Book Appointment</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="services.html">Menu</a></li>
+                    <li><a href="appointment.html">Book Table</a></li>
                 </ul>
             </div>
             <div class="footer-column">
                 <h3>Contact</h3>
-                <p><i class="fas fa-map-marker-alt" style="color: #E8B86B; margin-right: 8px;"></i>123 Dental Avenue, Smile City, CA 90210</p>
-                <p><i class="fas fa-phone" style="color: #E8B86B; margin-right: 8px;"></i>(555) 123-4567</p>
-                <p><i class="fas fa-envelope" style="color: #E8B86B; margin-right: 8px;"></i>hello@smilebright.com</p>
+                <p><i class="fas fa-map-marker-alt" style="color: #E8A317; margin-right: 8px;"></i>123 Food Street,
+                    Chennai, India</p>
+                <p><i class="fas fa-phone" style="color: #E8A317; margin-right: 8px;"></i>+91 98765 43210</p>
+                <p><i class="fas fa-envelope" style="color: #E8A317; margin-right: 8px;"></i>hello@spiceandsavor.com</p>
             </div>
             <div class="footer-column">
                 <h3>Hours</h3>
-                <p>Mon-Fri: 9am-6pm<br>Sat: 9am-2pm<br>Sun: Closed</p>
+                <p>Tue-Sun: 7pm-11pm<br>Mon: Closed</p>
             </div>
         </div>
         <div class="footer-bottom">
-            <p>&copy; 2024 SmileBright Dental. All rights reserved.</p>
+            <p>&copy; 2026 Spice & Savor. All rights reserved.</p>
         </div>
     </footer>
 
     <script>
         // FAQ Accordion JavaScript
-        document.addEventListener('DOMContentLoaded', function() {
-            // Accordion functionality
+        document.addEventListener('DOMContentLoaded', function () {
             const faqItems = document.querySelectorAll('.faq-item');
-            
+
             faqItems.forEach(item => {
                 const question = item.querySelector('.faq-question');
                 question.addEventListener('click', () => {
-                    // Close other items
                     faqItems.forEach(otherItem => {
                         if (otherItem !== item && otherItem.classList.contains('active')) {
                             otherItem.classList.remove('active');
                         }
                     });
-                    // Toggle current item
                     item.classList.toggle('active');
                 });
             });
 
             // Category filtering
             const categoryBtns = document.querySelectorAll('.category-btn');
-            
+
             categoryBtns.forEach(btn => {
                 btn.addEventListener('click', () => {
-                    // Update active button
                     categoryBtns.forEach(b => b.classList.remove('active'));
                     btn.classList.add('active');
-                    
+
                     const category = btn.getAttribute('data-category');
-                    
-                    // Filter FAQ items
+
                     faqItems.forEach(item => {
                         if (category === 'all' || item.getAttribute('data-category') === category) {
                             item.style.display = 'block';
@@ -275,4 +260,5 @@
         });
     </script>
 </body>
+
 </html>

@@ -3,26 +3,25 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Book your dental appointment online at SmileBright Dental. Same-day appointments available for emergencies. Free consultation for new patients.">
+    <meta name="description" content="Make a table reservation online at Spice & Savor. Reserve your dining slot for modern Indian fusion culinary art in Chennai.">
     <script type="application/ld+json">
     {
         "@context": "https://schema.org",
-        "@type": "DentalClinic",
-        "name": "SmileBright Dental",
-        "image": "https://images.unsplash.com/photo-1629909613654-28e377c37b09",
+        "@type": "Restaurant",
+        "name": "Spice & Savor",
+        "image": "images/hero-food.jpg",
         "address": {
             "@type": "PostalAddress",
-            "streetAddress": "123 Dental Avenue",
-            "addressLocality": "Smile City",
-            "addressRegion": "CA",
-            "postalCode": "90210"
+            "streetAddress": "123 Food Street",
+            "addressLocality": "Chennai",
+            "addressRegion": "Tamil Nadu",
+            "postalCode": "600001",
+            "addressCountry": "IN"
         },
-        "telephone": "(555) 123-4567",
-        "openingHours": "Mo-Fr 09:00-18:00, Sa 09:00-14:00",
-        "priceRange": "$$"
+        "telephone": "+91 98765 43210"
     }
     </script>
-    <title>Book Appointment - SmileBright Dental</title>
+    <title>Book a Table - Spice & Savor Restaurant</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -33,23 +32,25 @@
 <body>
     <header class="navbar">
         <div class="nav-container">
-            <a href="index.html" class="logo">SmileBright</a>
+            <a href="index.html" class="logo">
+                <i class="fas fa-utensils" style="color: #D1462F; margin-right: 8px;"></i>Spice & Savor
+            </a>
             <div class="nav-menu" id="navMenu">
                 <ul class="nav-list">
                     <li><a href="index.html" class="nav-link">Home</a></li>
-                    <li><a href="about.html" class="nav-link">About</a></li>
-                    <li><a href="services.html" class="nav-link">Services</a></li>
-                    <li><a href="meet-dentist.html" class="nav-link">Meet Dentist</a></li>
-                    <li><a href="testimonials.html" class="nav-link">Testimonials</a></li>
+                    <li><a href="about.html" class="nav-link">About Us</a></li>
+                    <li><a href="services.html" class="nav-link">Menu</a></li>
+                    <li><a href="meet-dentist.html" class="nav-link">Meet the Chef</a></li>
+                    <li><a href="testimonials.html" class="nav-link">Reviews</a></li>
                     <li><a href="faq.html" class="nav-link">FAQ</a></li>
                     <li><a href="contact.html" class="nav-link">Contact</a></li>
-                    <li class="mobile-only"><a href="appointment.html" class="btn-appointment">Book Appointment</a></li>
+                    <li class="mobile-only"><a href="appointment.html" class="btn-appointment active">Book a Table</a></li>
                 </ul>
             </div>
             <div class="nav-actions-desktop">
-                <a href="appointment.html" class="btn-appointment">Book Appointment</a>
+                <a href="appointment.html" class="btn-appointment active">Book a Table</a>
             </div>
-            <button class="hamburger-menu" id="hamburgerBtn">
+            <button class="hamburger-menu" id="hamburgerBtn" aria-label="Toggle navigation">
                 <span class="bar"></span>
                 <span class="bar"></span>
                 <span class="bar"></span>
@@ -60,8 +61,8 @@
     <main>
         <section class="page-header">
             <div class="page-header-content">
-                <h1>Book Your Appointment</h1>
-                <p>Schedule your visit in seconds. We'll confirm within 24 hours.</p>
+                <h1>Book Your Table</h1>
+                <p>Reserve your dining slot. We will confirm your table shortly.</p>
             </div>
         </section>
 
@@ -70,21 +71,21 @@
                 <div class="appointment-info">
                     <h2>What to Expect</h2>
                     <ul style="list-style: none; padding-left: 0;">
-                        <li><i class="fas fa-check" style="color: #0A6E6E; margin-right: 8px;"></i>Confirmation within 24 hours</li>
-                        <li><i class="fas fa-check" style="color: #0A6E6E; margin-right: 8px;"></i>Free consultation for new patients</li>
-                        <li><i class="fas fa-check" style="color: #0A6E6E; margin-right: 8px;"></i>Insurance verification before your visit</li>
-                        <li><i class="fas fa-check" style="color: #0A6E6E; margin-right: 8px;"></i>Text reminders 48 hours before</li>
+                        <li><i class="fas fa-check" style="color: #D1462F; margin-right: 8px;"></i>Confirmation within 1 hour during hours of operation</li>
+                        <li><i class="fas fa-check" style="color: #D1462F; margin-right: 8px;"></i>Tables held for up to 15 minutes past reservation time</li>
+                        <li><i class="fas fa-check" style="color: #D1462F; margin-right: 8px;"></i>Complimentary valet parking for diners</li>
+                        <li><i class="fas fa-check" style="color: #D1462F; margin-right: 8px;"></i>SMS reminder sent 2 hours before your dining slot</li>
                     </ul>
                     
                     <div class="contact-info-box">
                         <h3>Prefer to call?</h3>
-                        <a href="tel:5551234567" class="phone-number"><i class="fas fa-phone-alt" style="margin-right: 8px;"></i>(555) 123-4567</a>
-                        <p>Mon-Fri: 9am-6pm | Sat: 9am-2pm</p>
+                        <a href="tel:+919876543210" class="phone-number"><i class="fas fa-phone-alt" style="margin-right: 8px;"></i>+91 98765 43210</a>
+                        <p>Tue-Sun: 7:00 PM - 11:00 PM (Monday Closed)</p>
                     </div>
                 </div>
 
                 <div class="appointment-form-wrapper">
-                    <form id="appointmentForm" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+                    <form id="appointmentForm" action="#" method="POST">
                         <div class="form-group">
                             <label for="name">Full Name *</label>
                             <input type="text" id="name" name="name" required>
@@ -99,18 +100,44 @@
                             <label for="phone">Phone Number *</label>
                             <input type="tel" id="phone" name="phone" required>
                         </div>
-                        
-                        <div class="form-group">
-                            <label for="service">Service Needed *</label>
-                            <select id="service" name="service" required>
-                                <option value="">Select a service</option>
-                                <option value="general">General Checkup & Cleaning</option>
-                                <option value="cosmetic">Cosmetic Consultation</option>
-                                <option value="emergency">Emergency Dental Care</option>
-                                <option value="invisalign">Invisalign Consultation</option>
-                                <option value="root-canal">Root Canal</option>
-                                <option value="pediatric">Pediatric Dentistry</option>
-                            </select>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="guests">Number of Guests *</label>
+                                <select id="guests" name="guests" required>
+                                    <option value="">Select guests</option>
+                                    <option value="1">1 Guest</option>
+                                    <option value="2">2 Guests</option>
+                                    <option value="3">3 Guests</option>
+                                    <option value="4">4 Guests</option>
+                                    <option value="5">5 Guests</option>
+                                    <option value="6">6 Guests</option>
+                                    <option value="7">7 Guests</option>
+                                    <option value="8">8 Guests</option>
+                                    <option value="9">9 Guests</option>
+                                    <option value="10">10 Guests</option>
+                                    <option value="11">11 Guests</option>
+                                    <option value="12">12 Guests</option>
+                                    <option value="13">13 Guests</option>
+                                    <option value="14">14 Guests</option>
+                                    <option value="15">15 Guests</option>
+                                    <option value="16">16 Guests</option>
+                                    <option value="17">17 Guests</option>
+                                    <option value="18">18 Guests</option>
+                                    <option value="19">19 Guests</option>
+                                    <option value="20">20 Guests</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="occasion">Special Occasion</label>
+                                <select id="occasion" name="occasion">
+                                    <option value="None">None</option>
+                                    <option value="Birthday">Birthday</option>
+                                    <option value="Anniversary">Anniversary</option>
+                                    <option value="Business">Business Dinner</option>
+                                    <option value="Date">Date Night</option>
+                                </select>
+                            </div>
                         </div>
                         
                         <div class="form-row">
@@ -122,62 +149,59 @@
                                 <label for="time">Preferred Time *</label>
                                 <select id="time" name="time" required>
                                     <option value="">Select time</option>
-                                    <option value="9am">9:00 AM</option>
-                                    <option value="10am">10:00 AM</option>
-                                    <option value="11am">11:00 AM</option>
-                                    <option value="1pm">1:00 PM</option>
-                                    <option value="2pm">2:00 PM</option>
-                                    <option value="3pm">3:00 PM</option>
-                                    <option value="4pm">4:00 PM</option>
+                                    <option value="7:00 PM">7:00 PM</option>
+                                    <option value="7:30 PM">7:30 PM</option>
+                                    <option value="8:00 PM">8:00 PM</option>
+                                    <option value="8:30 PM">8:30 PM</option>
+                                    <option value="9:00 PM">9:00 PM</option>
+                                    <option value="9:30 PM">9:30 PM</option>
+                                    <option value="10:00 PM">10:00 PM</option>
+                                    <option value="10:30 PM">10:30 PM</option>
                                 </select>
                             </div>
                         </div>
                         
                         <div class="form-group">
-                            <label for="message">Additional Notes</label>
-                            <textarea id="message" name="message" rows="3" placeholder="Any specific concerns or questions?"></textarea>
+                            <label for="dietary">Dietary Requirements</label>
+                            <textarea id="dietary" name="dietary" rows="3" placeholder="Please specify any food allergies or dietary preferences (e.g. vegan, gluten-free, nut allergy)..."></textarea>
                         </div>
                         
-                        <button type="submit" class="btn-primary btn-submit">Request Appointment →</button>
-                        <p class="form-note">*Required fields. We'll respond within 24 hours.</p>
+                        <button type="submit" class="btn-primary btn-submit">Request Reservation →</button>
+                        <p class="form-note">*Required fields. Table is confirmed upon confirmation message.</p>
                     </form>
                 </div>
             </div>
         </section>
     </main>
 
-    <a href="appointment.html" class="floating-widget">
-        <i class="fas fa-exclamation-circle" style="margin-right: 8px;"></i>Emergency? Same-Day Appointments Available
-    </a>
-
     <footer class="footer">
         <div class="footer-container">
             <div class="footer-column">
-                <h3>SmileBright Dental</h3>
-                <p>Advanced dentistry with a gentle touch since 2010.</p>
+                <h3>Spice & Savor</h3>
+                <p>Authentic Flavors, Warm Hospitality. Modern Indian Fusion dining since 2015.</p>
             </div>
             <div class="footer-column">
                 <h3>Quick Links</h3>
                 <ul>
                     <li><a href="index.html">Home</a></li>
-                    <li><a href="about.html">About</a></li>
-                    <li><a href="services.html">Services</a></li>
-                    <li><a href="appointment.html">Book Appointment</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="services.html">Menu</a></li>
+                    <li><a href="appointment.html">Book Table</a></li>
                 </ul>
             </div>
             <div class="footer-column">
                 <h3>Contact</h3>
-                <p><i class="fas fa-map-marker-alt" style="color: #E8B86B; margin-right: 8px;"></i>123 Dental Avenue, Smile City, CA 90210</p>
-                <p><i class="fas fa-phone" style="color: #E8B86B; margin-right: 8px;"></i>(555) 123-4567</p>
-                <p><i class="fas fa-envelope" style="color: #E8B86B; margin-right: 8px;"></i>hello@smilebright.com</p>
+                <p><i class="fas fa-map-marker-alt" style="color: #E8A317; margin-right: 8px;"></i>123 Food Street, Chennai, India</p>
+                <p><i class="fas fa-phone" style="color: #E8A317; margin-right: 8px;"></i>+91 98765 43210</p>
+                <p><i class="fas fa-envelope" style="color: #E8A317; margin-right: 8px;"></i>hello@spiceandsavor.com</p>
             </div>
             <div class="footer-column">
                 <h3>Hours</h3>
-                <p>Mon-Fri: 9am-6pm<br>Sat: 9am-2pm<br>Sun: Closed</p>
+                <p>Tue-Sun: 7pm-11pm<br>Mon: Closed</p>
             </div>
         </div>
         <div class="footer-bottom">
-            <p>&copy; 2024 SmileBright Dental. All rights reserved.</p>
+            <p>&copy; 2026 Spice & Savor. All rights reserved.</p>
         </div>
     </footer>
 
@@ -187,10 +211,17 @@
             const name = document.getElementById('name').value;
             const email = document.getElementById('email').value;
             const phone = document.getElementById('phone').value;
+            const date = document.getElementById('date').value;
+            const time = document.getElementById('time').value;
+            const guests = document.getElementById('guests').value;
             
-            if (!name || !email || !phone) {
+            if (!name || !email || !phone || !date || !time || !guests) {
                 e.preventDefault();
                 alert('Please fill in all required fields.');
+            } else {
+                e.preventDefault();
+                alert('Thank you! Your table reservation request has been submitted. We will contact you via SMS or email shortly to confirm your booking.');
+                this.reset();
             }
         });
         

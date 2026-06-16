@@ -1,4 +1,4 @@
-// SmileBright Dental Clinic JavaScript
+// Spice & Savor Restaurant JavaScript
 document.addEventListener("DOMContentLoaded", () => {
     // DOM Elements
     const navbar = document.querySelector(".navbar");
@@ -64,7 +64,7 @@ document.addEventListener("DOMContentLoaded", () => {
     let pageName = currentPath.split("/").pop();
     
     // Map root or index directory paths to index.html
-    if (pageName === "" || pageName === "dentist-website" || pageName === "index") {
+    if (pageName === "" || pageName === "restaurant-website" || pageName === "index") {
         pageName = "index.html";
     }
 
